@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { BookOpen, ShieldCheck, Send, Library, LogOut, MessageCircle, CreditCard, AlertTriangle, X, Users, Settings } from 'lucide-react';
 import HCaptcha from '@hcaptcha/react-hcaptcha';
 import LoginForm from '../components/LoginForm';
@@ -661,7 +661,7 @@ export default function LandingPage({ user, isAdmin }) {
                 <div>
                   <h3 className="text-base font-bold text-gray-900 mb-1">Learning Career Expert Support Examples</h3>
                   <p className="text-gray-600 text-sm leading-relaxed">
-                    <a href="/pdf-links/Career-Search.pdf" target="_blank" rel="noreferrer" className="underline text-blue-600">Job search guidance</a>, <a href="/pdf-links/Resume-Guide.pdf" target="_blank" rel="noreferrer" className="underline text-blue-600">resume upgrade</a>, <a href="/pdf-links/Time-Management.pdf" target="_blank" rel="noreferrer" className="underline text-blue-600">time management</a>, career choices, <a href="/pdf-links/Interview-Guide.pdf" target="_blank" rel="noreferrer" className="underline text-blue-600">interview skills</a>, work/life balance, <a href="/pdf-links/Presentation-Techniques.pdf" target="_blank" rel="noreferrer" className="underline text-blue-600">presentation techniques</a>, <a href="/pdf-links/Research-Process.pdf" target="_blank" rel="noreferrer" className="underline text-blue-600">research process</a> development, and many other critical learning/career development topics.
+                    <Link to="/guides/career-search" className="underline text-blue-600">Job search guidance</Link>, <Link to="/guides/resume-guide" className="underline text-blue-600">resume upgrade</Link>, <Link to="/guides/time-management" className="underline text-blue-600">time management</Link>, career choices, <Link to="/guides/interview-guide" className="underline text-blue-600">interview skills</Link>, work/life balance, <Link to="/guides/presentation-techniques" className="underline text-blue-600">presentation techniques</Link>, <Link to="/guides/research-process" className="underline text-blue-600">research process</Link> development, and many other critical learning/career development topics.
                   </p>
                   <p className="text-gray-600 text-sm leading-relaxed mt-2">
                     Quick response when you need answers on skill building related topics from 9 am to midnight 7 days each week.

@@ -10,6 +10,7 @@ import ExpertDashboardPage from './pages/ExpertDashboardPage';
 import AdminGuidePage from './pages/AdminGuidePage';
 import AuthCallbackPage from './pages/AuthCallbackPage';
 import SubscriptionConfirmationPage from './pages/SubscriptionConfirmationPage';
+import GuideViewerPage from './pages/GuideViewerPage';
 
 const withTimeout = (promise, message, timeoutMs = 10000) => {
   let timeoutId;
@@ -207,6 +208,9 @@ export default function App() {
           <AdminGuidePage />
         </ProtectedAdminRoute>
       } />
+
+      {/* PDF guides with a back button (linked from the landing page) */}
+      <Route path="/guides/:slug" element={<GuideViewerPage />} />
 
       {/* Catch-all: redirect to home */}
       <Route path="*" element={<Navigate to="/" replace />} />
